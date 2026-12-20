@@ -1,0 +1,815 @@
+{
+ "version": 1,
+ "sounds": [
+  {
+   "id": "cabin-roof-rain",
+   "name": "Rain on the cabin roof",
+   "shortName": "Rain",
+   "family": "rain",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/cabin-roof-rain/sound.opus",
+   "bytes": 2946232,
+   "sha256": "38c3de033061148988327269df929454cd4e81ce0b33c55b244f596d21edb656",
+   "duration": 417.6,
+   "bundled": true
+  },
+  {
+   "id": "farmhouse-rain",
+   "name": "Farmhouse rain",
+   "shortName": "Farmhouse rain",
+   "family": "rain",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/farmhouse-rain/sound.opus",
+   "bytes": 304515,
+   "sha256": "ae2cc69b2498797ccc960b1575a66742c73f28031c6d0f1020485a9a5317581a",
+   "duration": 42.5,
+   "bundled": false
+  },
+  {
+   "id": "amazon-storm",
+   "name": "Amazon night storm",
+   "shortName": "Amazon storm",
+   "family": "thunder",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/amazon-storm/sound.opus",
+   "bytes": 610651,
+   "sha256": "31b6617a32a67858d0ec6653845a980990cbecc080ea18e25bf86f3f6fd216be",
+   "duration": 82.9,
+   "bundled": false
+  },
+  {
+   "id": "thunder",
+   "name": "Far thunder",
+   "shortName": "Thunder",
+   "family": "thunder",
+   "kind": "place",
+   "isEvent": true,
+   "file": "places/thunder/sound.opus",
+   "bytes": 683297,
+   "sha256": "19215d7fa41da01dd6a273727e1f900c7beee27a82a0bfaad2dfbb863653baa8",
+   "duration": 99.2,
+   "bundled": false
+  },
+  {
+   "id": "singing-ice",
+   "name": "Singing ice",
+   "shortName": "Singing ice",
+   "family": "water",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/singing-ice/sound.opus",
+   "bytes": 773639,
+   "sha256": "41738a7d51bb46c5eb0c2362ad4da60fcbf83454db4e90515728ee21bbf05bb3",
+   "duration": 133.3,
+   "bundled": false
+  },
+  {
+   "id": "hot-spring",
+   "name": "Hot spring",
+   "shortName": "Hot spring",
+   "family": "water",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/hot-spring/sound.opus",
+   "bytes": 904648,
+   "sha256": "11004137ec1966af85221f16d79a915f82d9dd610e5a7606f1a6bf31be295c30",
+   "duration": 135.6,
+   "bundled": false
+  },
+  {
+   "id": "sea-night",
+   "name": "Sea at night",
+   "shortName": "Sea",
+   "family": "water",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/sea-night/sound.opus",
+   "bytes": 384479,
+   "sha256": "d26b1b1a86846ae1ae16686d73a0baf54bae93baa6bb28c81f908a338723bc28",
+   "duration": 53.2,
+   "bundled": false
+  },
+  {
+   "id": "arctic-sleet",
+   "name": "Arctic wind and sleet",
+   "shortName": "Wind",
+   "family": "wind",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/arctic-sleet/sound.opus",
+   "bytes": 558442,
+   "sha256": "3201d89965fc29197d800fb30271e91dd476d8d303a51c1b7cddc343fbc695c4",
+   "duration": 49.4,
+   "bundled": false
+  },
+  {
+   "id": "fire",
+   "name": "Campfire",
+   "shortName": "Fire",
+   "family": "fire",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/fire/sound.opus",
+   "bytes": 282831,
+   "sha256": "8e2cf2838080857d843511b731fbd23cbc8bf76e56769858e4d76efe5ec8db3b",
+   "duration": 29.9,
+   "bundled": false
+  },
+  {
+   "id": "night-train",
+   "name": "Night train",
+   "shortName": "Train",
+   "family": "travel",
+   "kind": "place",
+   "isEvent": false,
+   "file": "places/night-train/sound.opus",
+   "bytes": 686248,
+   "sha256": "b1136129a54c4058bec8f4f2cfdd0d82f2a3896de07fd8227dc3e362ec5e04d7",
+   "duration": 95.6,
+   "bundled": false
+  },
+  {
+   "id": "noise-white",
+   "name": "White noise",
+   "shortName": "White noise",
+   "family": "noise",
+   "kind": "generated",
+   "noiseColor": "white"
+  },
+  {
+   "id": "noise-pink",
+   "name": "Pink noise",
+   "shortName": "Pink noise",
+   "family": "noise",
+   "kind": "generated",
+   "noiseColor": "pink"
+  },
+  {
+   "id": "noise-brown",
+   "name": "Brown noise",
+   "shortName": "Brown noise",
+   "family": "noise",
+   "kind": "generated",
+   "noiseColor": "brown"
+  },
+  {
+   "id": "noise-grey",
+   "name": "Grey noise",
+   "shortName": "Grey noise",
+   "family": "noise",
+   "kind": "generated",
+   "noiseColor": "grey"
+  },
+  {
+   "id": "noise-green",
+   "name": "Green noise",
+   "shortName": "Green noise",
+   "family": "noise",
+   "kind": "generated",
+   "noiseColor": "green"
+  },
+  {
+   "id": "noise-blue",
+   "name": "Blue noise",
+   "shortName": "Blue noise",
+   "family": "noise",
+   "kind": "generated",
+   "noiseColor": "blue"
+  }
+ ],
+ "places": [
+  {
+   "id": "cabin-roof-rain",
+   "name": "Rain on the cabin roof",
+   "location": "Australia",
+   "description": "Rain on the tin roof of an old shed in Australia: steady, close and soft.",
+   "photo": "assets/places/cabin-roof-rain/photo.jpg",
+   "soundId": "cabin-roof-rain",
+   "family": "rain",
+   "tags": [
+    "Rain"
+   ],
+   "lengthSec": 417,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "Alyson Kral, United States Forest Service",
+     "licence": "Public domain (US Gov work)",
+     "url": "https://commons.wikimedia.org/wiki/File:Donnelly_Cabin_1_-_Malheur_NF_Oregon.jpg",
+     "short": "A. Kral/USFS"
+    },
+    {
+     "kind": "sound",
+     "author": "Duane Null",
+     "licence": "PDM 1.0",
+     "url": "https://archive.org/details/aporee_66172_76498"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/cabin-roof-rain/photo.jpg",
+    "bytes": 572142,
+    "sha256": "7b5ff61a7baec55ad3d1a59711288e8a3258af6039e68409e04070996f2b68bc"
+   }
+  },
+  {
+   "id": "farmhouse-rain",
+   "name": "Farmhouse rain",
+   "location": "Japan Alps",
+   "description": "Rain around an old farmhouse in Ina, in the Japan Alps: drops on the roof and the yard.",
+   "photo": "assets/places/farmhouse-rain/photo.jpg",
+   "soundId": "farmhouse-rain",
+   "family": "rain",
+   "tags": [
+    "Rain"
+   ],
+   "lengthSec": 42,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "lumoplank",
+     "licence": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hida_Folk_Village_-_HidaFolkVillage6466.jpg"
+    },
+    {
+     "kind": "sound",
+     "author": "RutgerMuller",
+     "licence": "CC0 1.0",
+     "url": "https://freesound.org/people/RutgerMuller/sounds/361872/"
+    },
+    {
+     "kind": "video",
+     "author": "BLM Oregon & Washington (video: Greg Shine, BLM)",
+     "licence": "Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Lost_Lake_(33497670251).webm",
+     "short": "G. Shine/BLM",
+     "shows": "rain on a forest pond, Lost Lake"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/farmhouse-rain/photo.jpg",
+    "bytes": 781547,
+    "sha256": "83715c1fc0cfa21a250ba6ea7bb700264ac6a2a786a4299f348e9ef2769c4de7"
+   },
+   "loop": {
+    "file": "places/farmhouse-rain/loop.mp4",
+    "bytes": 3670335,
+    "sha256": "59a5cb79d0f0bc694b8a3c7d54793d21ab0c8c6e942d3bae92f4e7b58a2eb2e4"
+   },
+   "poster": {
+    "file": "places/farmhouse-rain/poster.jpg",
+    "bytes": 263074,
+    "sha256": "4c8350df55318e6124d5b5b083098bde233139098d5a765f4f6b3676bb7dd092"
+   }
+  },
+  {
+   "id": "amazon-storm",
+   "name": "Amazon night storm",
+   "location": "Amazon rainforest, Brazil",
+   "description": "Thunder and heavy rain at night in the Amazon rainforest.",
+   "photo": "assets/places/amazon-storm/photo.jpg",
+   "soundId": "amazon-storm",
+   "family": "thunder",
+   "tags": [
+    "Rain & thunder"
+   ],
+   "lengthSec": 82,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "flowcomm",
+     "licence": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Evening_at_Amazon_rainforest,_Brazil_-_2026.jpg"
+    },
+    {
+     "kind": "sound",
+     "author": "felix.blume (Felix Blume)",
+     "licence": "CC0 1.0",
+     "url": "https://freesound.org/people/felix.blume/sounds/410078/"
+    },
+    {
+     "kind": "video",
+     "author": "Sean Korbitz",
+     "licence": "CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Time_Lapse_of_Thunderstorms.webm",
+     "shows": "a storm cloud over Colorado"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/amazon-storm/photo.jpg",
+    "bytes": 424543,
+    "sha256": "1c0ff242410949155f57d10f31d00be5844c84f6389aafa88216bfd9ebc0fe19"
+   },
+   "loop": {
+    "file": "places/amazon-storm/loop.mp4",
+    "bytes": 2090148,
+    "sha256": "025ddb25d402879c50a9fc271b61a1e643bc36a359cdcf62541410cf36735acb"
+   },
+   "poster": {
+    "file": "places/amazon-storm/poster.jpg",
+    "bytes": 47673,
+    "sha256": "eef7f0cf8939c1f73453b82281a576d70dafc84149af4d5b94fd203ed62b0f25"
+   }
+  },
+  {
+   "id": "thunder",
+   "name": "Far thunder",
+   "location": "About 10 km away",
+   "description": "Distant thunder at midnight, about ten kilometres away. It rolls in now and then.",
+   "photo": "assets/places/thunder/photo.jpg",
+   "soundId": "thunder",
+   "family": "thunder",
+   "tags": [
+    "Rain & thunder"
+   ],
+   "lengthSec": 99,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "NOAA Photo Library",
+     "licence": "Public domain (US Gov work)",
+     "url": "https://commons.wikimedia.org/wiki/File:Lightning_in_Dallas_2015.jpg"
+    },
+    {
+     "kind": "sound",
+     "author": "klankbeeld",
+     "licence": "CC BY 4.0",
+     "url": "https://freesound.org/people/klankbeeld/sounds/238330/"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/thunder/photo.jpg",
+    "bytes": 152366,
+    "sha256": "0f8a43bdaae42ab7e960cfd0eedb65ecfe758e0f2cb0f69d71250db3d96d7c78"
+   }
+  },
+  {
+   "id": "singing-ice",
+   "name": "Singing ice",
+   "location": "Yellowstone Lake",
+   "description": "Ice on Yellowstone Lake shifting and \"singing\" — long, whale-like tones under a quiet sky. Recorded by the National Park Service.",
+   "photo": "assets/places/singing-ice/photo.jpg",
+   "soundId": "singing-ice",
+   "family": "water",
+   "tags": [
+    "Water"
+   ],
+   "lengthSec": 133,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "Yellowstone National Park",
+     "licence": "Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:A_thin_layer_of_ice_covers_Yellowstone_Lake_in_early_winter_(53519240616).jpg",
+     "short": "Yellowstone NP"
+    },
+    {
+     "kind": "sound",
+     "author": "National Park Service, Yellowstone",
+     "licence": "Public domain (US Gov work)",
+     "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YellowstoneLakeSings.mp3",
+     "short": "National Park Service"
+    },
+    {
+     "kind": "video",
+     "author": "U.S. Fish and Wildlife Service – Midwest Region (video: Courtney Celley/USFWS)",
+     "licence": "Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Sheets_of_Ice_on_the_Mississippi_River_(15405314334).webm",
+     "short": "C. Celley/USFWS",
+     "shows": "river ice on the Mississippi"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/singing-ice/photo.jpg",
+    "bytes": 260161,
+    "sha256": "df3849e8f2ee2eac61b53726e3ae40a7a41b16ed9b2ce5457065af77d9606eac"
+   },
+   "loop": {
+    "file": "places/singing-ice/loop.mp4",
+    "bytes": 3584780,
+    "sha256": "87af341d308c97796da5d36b984bc207a77ff2e505caed159b1d628178c37bcd"
+   },
+   "poster": {
+    "file": "places/singing-ice/poster.jpg",
+    "bytes": 149667,
+    "sha256": "fc2f81cc5548835013406fbaa04a9472f9f4fc69e10f5c7fa04d582b589130be"
+   }
+  },
+  {
+   "id": "hot-spring",
+   "name": "Hot spring",
+   "location": "Yellowstone",
+   "description": "Beryl Spring in Yellowstone, boiling and steaming in a steady hush.",
+   "photo": "assets/places/hot-spring/photo.jpg",
+   "soundId": "hot-spring",
+   "family": "water",
+   "tags": [
+    "Water"
+   ],
+   "lengthSec": 135,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "Yellowstone National Park",
+     "licence": "Public domain (US Gov work)",
+     "url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_and_boardwalk.jpg",
+     "short": "Yellowstone NP"
+    },
+    {
+     "kind": "video",
+     "author": "James St. John",
+     "licence": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:White_Dome_Geyser_erupting.webm"
+    },
+    {
+     "kind": "sound",
+     "author": "National Park Service, Yellowstone",
+     "licence": "Public domain (US Gov work)",
+     "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLBerylSpring20150315T45ms013.mp3",
+     "short": "National Park Service"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/hot-spring/photo.jpg",
+    "bytes": 552180,
+    "sha256": "3d1bc20f3b46da1ef3292f46803cbbf1b42e6f30f5c12b038a4585bb9f0c3f74"
+   },
+   "loop": {
+    "file": "places/hot-spring/loop.mp4",
+    "bytes": 1722921,
+    "sha256": "43f13c7d6b74eaecf40ac16ebb54dbbca4ba90f72d7919da6be52271c918fe5e"
+   },
+   "poster": {
+    "file": "places/hot-spring/poster.jpg",
+    "bytes": 51438,
+    "sha256": "f3e3f181de8974a9f70e684dcd0c6c9e1a74e74dfac723821ec409c52131ad74"
+   }
+  },
+  {
+   "id": "sea-night",
+   "name": "Sea at night",
+   "location": "Trapani, Sicily",
+   "description": "A quiet night in a Sicilian boat harbour: water against the quay, ropes creaking.",
+   "photo": "assets/places/sea-night/photo.jpg",
+   "soundId": "sea-night",
+   "family": "water",
+   "tags": [
+    "Water"
+   ],
+   "lengthSec": 53,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "Gangulybiswarup",
+     "licence": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ocean_Waves_In_The_Dusk_-_Arabian_Sea_India_2026-09-06_05708.jpg"
+    },
+    {
+     "kind": "video",
+     "author": "Alexander Grebenkov",
+     "licence": "CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ocean_waves_at_L%C3%A6kjavik_beach,_Iceland.webm"
+    },
+    {
+     "kind": "sound",
+     "author": "andreatondi1971",
+     "licence": "PDM 1.0",
+     "url": "https://archive.org/details/aporee_70103_81656"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/sea-night/photo.jpg",
+    "bytes": 549345,
+    "sha256": "a6f2e32334005e52ffda69448e2b019de79b4144810af031061f9630f047cce7"
+   },
+   "loop": {
+    "file": "places/sea-night/loop.mp4",
+    "bytes": 2068709,
+    "sha256": "58317a8b4235245e894a0f0e8ce6e27c87a332d97dbd36b40b1adc3d19683144"
+   },
+   "poster": {
+    "file": "places/sea-night/poster.jpg",
+    "bytes": 95550,
+    "sha256": "f8e72229a98572fa64a88dd78363968be192d76494085672ce6525a76ffd4876"
+   }
+  },
+  {
+   "id": "arctic-sleet",
+   "name": "Arctic wind and sleet",
+   "location": "Near Tromsø",
+   "description": "Wind and sleet on a mountain near Tromsø, Norway, in October.",
+   "photo": "assets/places/arctic-sleet/photo.jpg",
+   "soundId": "arctic-sleet",
+   "family": "wind",
+   "tags": [
+    "Wind"
+   ],
+   "lengthSec": 49,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "Alshemal Norway",
+     "licence": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Winter_fjord_and_mountain_pass_landscape_near_Troms%C3%B8vik_and_Brosmetinden_Kval%C3%B8ya_Troms%C3%B8_by_Alshemal_Norway.jpg"
+    },
+    {
+     "kind": "sound",
+     "author": "anguscarlyle (Angus Carlyle)",
+     "licence": "PDM 1.0",
+     "url": "https://archive.org/details/aporee_65561_75722"
+    },
+    {
+     "kind": "video",
+     "author": "Extemporalist",
+     "licence": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lake_Okanagan_snowfall_near_Bertram_Creek.webm",
+     "shows": "snow over Lake Okanagan"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/arctic-sleet/photo.jpg",
+    "bytes": 353324,
+    "sha256": "957cb17857b9234eaa2f268f7c521960cd067711eba14f632c7ff01459ee2f75"
+   },
+   "loop": {
+    "file": "places/arctic-sleet/loop.mp4",
+    "bytes": 3643122,
+    "sha256": "44ac656439df77581dd6a87505328fbf0af5a14c66c29e49b4ba679cf5c31ccc"
+   },
+   "poster": {
+    "file": "places/arctic-sleet/poster.jpg",
+    "bytes": 313956,
+    "sha256": "b8942226c4bdae9ba5ebc73c6957959bccfd019acb4c4118a25c1524b6b8059a"
+   }
+  },
+  {
+   "id": "fire",
+   "name": "Campfire",
+   "location": "Sweden",
+   "description": "A quiet campfire at night, with crickets, in Sweden.",
+   "photo": "assets/places/fire/photo.jpg",
+   "soundId": "fire",
+   "family": "fire",
+   "tags": [
+    "Fire"
+   ],
+   "lengthSec": 29,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "Alasdair",
+     "licence": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Campfire_at_Bramble_Bield.jpg"
+    },
+    {
+     "kind": "sound",
+     "author": "byewokko",
+     "licence": "PDM 1.0",
+     "url": "https://archive.org/details/aporee_44529_50624"
+    },
+    {
+     "kind": "video",
+     "author": "Virginia State Parks",
+     "licence": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Campfire_at_night_-_Claytor_Lake_State_Park_-_video.webm"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/fire/photo.jpg",
+    "bytes": 285400,
+    "sha256": "fbe4070092cc2e0598f82187d84f2e7f048bb7360c7e8e5527d98eeba31e2810"
+   },
+   "loop": {
+    "file": "places/fire/loop.mp4",
+    "bytes": 2943274,
+    "sha256": "c42b62fa52c232d5c74935fdd15855e9719daf1ca9ce7108fa4cd794f0a89469"
+   },
+   "poster": {
+    "file": "places/fire/poster.jpg",
+    "bytes": 107753,
+    "sha256": "bbb17b00bb47aef071895e9dad24bfaa8e763e2c2bb1a6006240a60942cac8ac"
+   }
+  },
+  {
+   "id": "night-train",
+   "name": "Night train",
+   "location": "Finland",
+   "description": "A sleeping car on a Finnish night train, rolling through the dark.",
+   "photo": "assets/places/night-train/photo.jpg",
+   "soundId": "night-train",
+   "family": "travel",
+   "tags": [
+    "Travel"
+   ],
+   "lengthSec": 95,
+   "credits": [
+    {
+     "kind": "photo",
+     "author": "Alex Sirac",
+     "licence": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Single_person_cabin_in_the_night_train_from_Budapest_to_Berlin.jpg"
+    },
+    {
+     "kind": "sound",
+     "author": "YleArkisto",
+     "licence": "CC BY 4.0",
+     "url": "https://freesound.org/people/YleArkisto/sounds/324926/"
+    }
+   ],
+   "photoRemote": {
+    "file": "places/night-train/photo.jpg",
+    "bytes": 347351,
+    "sha256": "0846b95ade7b11a08aff9ded908d91326de69ec282f2b48aa5e6bf58021f42c6"
+   }
+  }
+ ],
+ "tonightDefault": {
+  "id": "tonight-default",
+  "name": "Rain on the cabin roof",
+  "placeId": "cabin-roof-rain",
+  "curated": true,
+  "layers": [
+   {
+    "soundId": "cabin-roof-rain",
+    "loudness": 70,
+    "angleDeg": 180,
+    "distance": 0.2
+   },
+   {
+    "soundId": "fire",
+    "loudness": 60,
+    "angleDeg": 270,
+    "distance": 0.3
+   },
+   {
+    "soundId": "thunder",
+    "loudness": 40,
+    "angleDeg": 115,
+    "distance": 0.9,
+    "rate": "rare"
+   },
+   {
+    "soundId": "noise-brown",
+    "loudness": 55,
+    "angleDeg": 30,
+    "distance": 0.25
+   }
+  ]
+ },
+ "startingPoints": [
+  {
+   "id": "start-noisy-room",
+   "name": "Noisy room",
+   "need": "noisyRoom",
+   "curated": true,
+   "subtitle": "Brown noise + rain · covers traffic",
+   "layers": [
+    {
+     "soundId": "noise-brown",
+     "loudness": 65,
+     "angleDeg": 0,
+     "distance": 0.2
+    },
+    {
+     "soundId": "cabin-roof-rain",
+     "loudness": 55,
+     "angleDeg": 180,
+     "distance": 0.3
+    }
+   ]
+  },
+  {
+   "id": "start-busy-mind",
+   "name": "Busy mind",
+   "need": "busyMind",
+   "curated": true,
+   "subtitle": "Soft rain + far thunder · gentle to follow",
+   "layers": [
+    {
+     "soundId": "farmhouse-rain",
+     "loudness": 55,
+     "angleDeg": 180,
+     "distance": 0.3
+    },
+    {
+     "soundId": "thunder",
+     "loudness": 35,
+     "angleDeg": 90,
+     "distance": 0.9,
+     "rate": "rare"
+    }
+   ]
+  },
+  {
+   "id": "start-partner-snores",
+   "name": "Partner snores",
+   "need": "partnerSnores",
+   "curated": true,
+   "subtitle": "Pink noise, a bit louder · covers snoring",
+   "layers": [
+    {
+     "soundId": "noise-pink",
+     "loudness": 70,
+     "angleDeg": 0,
+     "distance": 0.15
+    }
+   ]
+  },
+  {
+   "id": "start-kids-room",
+   "name": "Kids' room",
+   "need": "kidsRoom",
+   "curated": true,
+   "subtitle": "Low, steady sea · volume capped",
+   "layers": [
+    {
+     "soundId": "sea-night",
+     "loudness": 45,
+     "angleDeg": 0,
+     "distance": 0.6
+    }
+   ]
+  }
+ ],
+ "learn": [
+  {
+   "id": "steady-wake",
+   "title": "A steady wake time",
+   "subtitle": "The habit that helps most",
+   "minutes": 2,
+   "paragraphs": [
+    "Of all the sleep habits, a steady wake time is the one sleep experts put first: get up at about the same time every day, weekends too. Sleep thrives on a pattern.",
+    "Morning light then sets your body clock, so sleepiness arrives at a steadier hour in the evening.",
+    "Find the wake time that suits you, then keep it. Let bedtime follow sleepiness: go to bed when you feel sleepy, not just tired."
+   ],
+   "sources": [
+    "Espie CA. The '5 principles' of good sleep health. J Sleep Res, 2022.",
+    "Foster RG. Sleep, circadian rhythms and health. Interface Focus, 2020."
+   ]
+  },
+  {
+   "id": "research",
+   "title": "Sound and sleep: the research",
+   "subtitle": "When not to play all night",
+   "minutes": 3,
+   "paragraphs": [
+    "Steady sound can make sudden noises — a door, traffic, a partner — stand out less. The evidence is thin: one small study found people fell asleep a few minutes faster with it, and reviews call the evidence mixed.",
+    "Playing sound all night isn't free. In a 2026 laboratory study, pink noise played all night cut dream (REM) sleep by about 19 minutes.",
+    "That's why Sleep Noise fades out after your timer by default. All night is there when you choose it, and stays quiet."
+   ],
+   "sources": [
+    "Messineo L. et al. Frontiers in Neurology, 2017 — funded by a sound-machine maker.",
+    "Riedy SM et al. Noise as a sleep aid: a systematic review. Sleep Med Rev, 2021.",
+    "Basner M. et al. Sleep, 2026 (PubMed 41627391)."
+   ]
+  },
+  {
+   "id": "noisy-room",
+   "title": "A noisy room",
+   "subtitle": "Earplugs, masking, speaker spot",
+   "minutes": 3,
+   "paragraphs": [
+    "If noise wakes you, try earplugs first. In a 2026 laboratory study they blocked nearly all the effects of traffic and aircraft noise — better than pink noise did.",
+    "Steady sound can soften sudden noises. Keep it just loud enough to do that, and put the phone across the room, not next to your ear.",
+    "Reviews of sound as a sleep aid found the evidence mixed, so treat it as something to try, not a cure."
+   ],
+   "sources": [
+    "Basner M. et al. Sleep, 2026 (PubMed 41627391).",
+    "Riedy SM et al. Sleep Med Rev, 2021.",
+    "Capezuti E. et al. Systematic review: auditory stimulation and sleep. J Clin Sleep Med, 2022."
+   ]
+  },
+  {
+   "id": "timer",
+   "title": "Why a timer is the default",
+   "subtitle": "Fading out protects dream sleep",
+   "minutes": 1,
+   "paragraphs": [
+    "In a 2026 laboratory study, pink noise played all night cut dream (REM) sleep by about 19 minutes a night, and more at higher volume.",
+    "Most people want sound while falling asleep, not all night. So Sleep Noise plays for a while, then fades out slowly. All night is still there if you choose it."
+   ],
+   "sources": [
+    "Basner M. et al. Sleep, 2026 (PubMed 41627391)."
+   ]
+  },
+  {
+   "id": "doctor",
+   "title": "When to talk to a doctor",
+   "subtitle": "Signs that need more than sound",
+   "minutes": 2,
+   "paragraphs": [
+    "If poor sleep has lasted for months, or it is hurting your days, talk to a doctor. CBT for insomnia is the recommended first treatment, with a therapist or a proven digital programme.",
+    "Loud snoring with pauses in breathing, gasping or choking at night, or falling asleep during the day can be signs of sleep apnoea. These need a doctor, not a sound.",
+    "Sleep Noise is not a medical device. It can make nights calmer, but it does not diagnose or treat sleep problems."
+   ],
+   "sources": [
+    "Edinger JD et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an AASM guideline. J Clin Sleep Med, 2021.",
+    "NICE. Sleepio to treat insomnia (HTG624), 2022."
+   ]
+  }
+ ],
+ "schema": 1,
+ "updated": "2026-12-20T12:10:24Z"
+}
